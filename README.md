@@ -57,7 +57,7 @@ On-time delivery, late-order volume, average reviews by delay duration, and stat
 | `Olist_SQL/02_delivery_vs_reviews.sql` | Delivery performance and review analysis |
 | `Olist_SQL/03_geographic_analysis.sql` | State and city-level comparisons |
 | `Olist_SQL/04_sales_analysis.sql` | Sales KPIs and monthly trends |
-| `Olist_Analytics_Final/Olist_Analytics_Final.pbix` | Interactive Power BI report |
+| `Olist_Analytics_Final.pbix` | Interactive Power BI report |
 | `screenshots/` | Report previews |
 
 To explore the report, open the PBIX file in Power BI Desktop. To refresh the data or run the SQL scripts, import the original orders, order items, reviews and customers CSV files into a SQL Server database named `Olist_Analytics`, using the corresponding table names (`dbo.orders`, `dbo.order_items`, `dbo.order_reviews`, `dbo.customers`). Update the report's SQL Server connection to match your environment before refreshing.
